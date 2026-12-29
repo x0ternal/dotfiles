@@ -7,6 +7,3 @@ Kitty + Starship, Catppuccin style, on Arch + GNOME.
     cp kitty/kitty.conf ~/.config/kitty/
     cp starship/starship.toml ~/.config/
     echo 'eval "$(starship init bash)"' >> ~/.bashrc
-
-## Preview
-![preview](preview.png)
