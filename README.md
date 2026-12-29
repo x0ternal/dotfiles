@@ -9,4 +9,4 @@ Kitty + Starship, Catppuccin style, on Arch + GNOME.
     echo 'eval "$(starship init bash)"' >> ~/.bashrc
 
 ## Preview
-![preview](preview.png)
+![preview](wow.png)
