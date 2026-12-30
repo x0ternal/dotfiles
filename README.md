@@ -1,4 +1,4 @@
-# dotfiles
+# My-Terminal
 Kitty + Starship, Catppuccin style, on Arch + GNOME.
 
 ## Install
